@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thamizhisai R | Embedded Engineer Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6; 
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:60px 30px;
+    overflow: hidden;
+}
+
+.profile-pic{
+    width:250px;
+    height:300px;
+    border-radius:15px;
+    object-fit:cover;
+    border: 4px solid white;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px auto;
+    font-size:1.2rem;
+}
+
+.contact{
+    margin-top:20px;
+}
+
+.contact a{
+    text-decoration:none;
+    color:white;
+    border:1px solid white;
+    padding:10px 15px;
+    border-radius:5px;
+    margin:5px;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    background:white;
+    color:#2563eb;
+}
+
+section{
+    padding:50px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0f172a;
+}
+
+.about{
+    text-align:center;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.project{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-left:5px solid #2563eb;
+    border-radius:8px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.edu{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:8px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.certifications ul{
+    list-style:none;
+}
+
+.certifications li{
+    background:white;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:8px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin:5px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <!-- Replace profile.jpg with your image name -->
+    <img src="profile.jpg.jpeg" alt="Thamizhisai R" class="profile-pic">
+
+    <h1>Thamizhisai R</h1>
+    <p>Embedded Systems Engineer | Electronics & Communication Engineer</p>
+
+    <div class="contact">
+        <a href="mailto:thamizhisai2002@gmail.com">Email</a>
+        <a href="https://github.com/thamizhisai" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/thamizhisai01" target="_blank">LinkedIn</a>
+    </div>
+
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        Passionate Electronics and Communication Engineering graduate with expertise in
+        Embedded C, C++, ARM7, LPC2129 Microcontrollers, Linux Internals, UART, SPI,
+        I2C, CAN and TCP/IP protocols. Looking for opportunities to contribute innovative
+        solutions as an Embedded Systems Engineer.
+    </p>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="card">
+            <h3>Programming Languages</h3>
+            <p>C Programming, C++, Embedded C</p>
+        </div>
+
+        <div class="card">
+            <h3>Microcontrollers</h3>
+            <p>ARM7, LPC2129</p>
+        </div>
+
+        <div class="card">
+            <h3>Protocols</h3>
+            <p>UART, SPI, I2C, CAN, TCP/IP</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>KEIL IDE, Arduino IDE</p>
+        </div>
+
+        <div class="card">
+            <h3>Operating Systems</h3>
+            <p>Linux Internals, OS Concepts</p>
+        </div>
+
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <p>Problem Solving, Teamwork, Adaptability, Time Management</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Smart Body Control Module for Vehicle Systems</h3>
+        <p>
+            Developed a Body Control Module using CAN Protocol for vehicle
+            subsystems such as indicators, lights and wipers. Reduced wiring
+            complexity and improved communication efficiency.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Intelligent Irrigation System for Sustainable Farming</h3>
+        <p>
+            Built an LPC2129 based irrigation system using moisture sensors,
+            relay control and GSM (SIM800C) communication for remote monitoring
+            and efficient water management.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Deep Sea Fisherman Location Detection Using GIS</h3>
+        <p>
+            Designed a GPS and GIS based Android application to track fishermen
+            locations and prevent accidental maritime border crossings.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+
+    <div class="edu">
+        <h3>B.E - Electronics & Communication Engineering</h3>
+        <p>Anjalai Ammal Mahalingam Engineering College</p>
+        <p>2020 - 2024</p>
+    </div>
+
+    <div class="edu">
+        <h3>Higher Secondary Education</h3>
+        <p>Vidhya Vikas Higher Secondary School</p>
+        <p>80%</p>
+    </div>
+
+    <div class="edu">
+        <h3>SSLC</h3>
+        <p>London Krishnamoorthi Higher Secondary School</p>
+        <p>82%</p>
+    </div>
+
+</section>
+
+<section class="certifications">
+    <h2>Certifications</h2>
+
+    <ul>
+        <li>Advanced Embedded System Course - Vector India Pvt Ltd</li>
+        <li>Embedded System Training - CodeBind Technology, Trichy</li>
+        <li>Embedded with IoT - IBM (Naan Mudhalvan)</li>
+        <li>Employability Skills Development Program - TITAN LEAP</li>
+        <li>NSS Volunteer</li>
+    </ul>
+
+</section>
+
+<footer>
+    <h2>Contact</h2>
+    <p>📍 Thanjavur, Tamil Nadu</p>
+    <p>📧 thamizhisai2002@gmail.com</p>
+    <p>📞 +91 75581 15366</p>
+</footer>
+
+</body>
+</html>

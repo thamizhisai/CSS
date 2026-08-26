@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Navigation Bar</title>
+        <style>
+            body{
+                margin: 0;
+                padding: 0;
+                background-image: url(https://img.magnific.com/free-vector/night-landscape-with-lake-mountains-trees-coast-vector-cartoon-illustration-nature-scene-with-coniferous-forest-river-shore-rocks-moon-stars-dark-sky_107791-8253.jpg?semt=ais_hybrid&w=740&q=80);
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+                height: 100vh;
+                font-family: arial;
+            }
+            nav{
+                display: flex;
+                gap: 40px;
+                padding: 15px 30px;
+                justify-content:flex-end;
+                position: sticky;
+                top: 0;
+                background: rgba(0, 0, 0, 0.5);
+            }
+            nav a{
+                color: white;
+                font-size: 20px;
+                transition: 0.3s;
+            }
+            nav a:hover {
+                color: yellow;
+                transform: scale(1.1);
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+        <div class="contact">
+        <a href="mailto:thamizhisai2002@gmail.com">Email</a>
+        <a href="https://github.com/thamizhisai" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/thamizhisai01" target="_blank">LinkedIn</a>
+        </div>
+        </nav>
+    </body>
+</html>

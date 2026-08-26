@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial, sans-serif;
+    /*background:linear-gradient(to right,#e3f2fd,#ffffff);*/
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:250px;
+    border:2px solid blue;
+    border-radius:25px;
+    padding:15px;
+    position:relative;
+    text-align:center;
+    box-shadow: rgba(0,0,0,0.2);
+    transition:0.5s;
+}
+
+.tag{
+    position:absolute;
+    top:15px;
+    left:15px;
+    border:2px solid blue;
+    border-radius:8px;
+    padding:5px 10px;
+    background-color: lightblue;
+}
+
+.diamond{
+    width:20px;
+    height:20px;
+    border:2px solid blue;
+    position:absolute;
+    top:20px;
+    right:20px;
+    transform:rotate(45deg);
+    transition:0.5s;
+}
+
+.card:hover .diamond{
+    background-color:orange;
+    border-color:red;
+}
+.card:hover .image-box img{
+    transform: scale(1.1);
+}
+
+.image-box{
+    width:200px;
+    height:180px;
+    border:2px solid blue;
+    border-radius:20px;
+    margin:40px auto 15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.image-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition: 0.5s;
+}
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+    font-size:18px;
+}
+
+.desc{
+    margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <div class="tag">Shop Bike</div>
+        <div class="diamond"></div>
+
+        <div class="image-box">
+            <img src="https://images.hindustantimes.com/auto/img/2023/10/01/960x540/2023_Royal_Enfield_Bullet_350_1693620256587_1696156137610.png" alt="model image">
+        </div>
+
+        <div class="info">
+            <span>Royal Enfield</span>
+            <span>4.5★</span>
+        </div>
+
+        <div class="desc">Royal Enfield sees sales slump 350cc motorcycle segment in september</div>
+    </div>
+
+    <div class="card">
+        <div class="tag">Shop Bike</div>
+        <div class="diamond"></div>
+
+        <div class="image-box">
+            <img src="https://cdn.shopify.com/s/files/1/0582/1104/1303/files/TVS-Ronin.jpg?v=1709314371" alt="model image">
+        </div>
+
+        <div class="info">
+            <span>TVS</span>
+            <span>4.5★</span>
+        </div>
+
+        <div class="desc">Discover the latest TVS bike models for 2024. Explore top features, performance specs, and find the perfect ride for your needs.</div>
+    </div>
+
+    <div class="card">
+        <div class="tag">Shop Bike</div>
+        <div class="diamond"></div>
+
+        <div class="image-box">
+            <img src="https://media.zigcdn.com/media/model/2025/Sep/honda-livo-right-side-view_360x240.jpg" alt="">
+        </div>
+
+        <div class="info">
+            <span>Hero</span>
+            <span>4.5★</span>
+        </div>
+
+        <div class="desc">SAVE UP TO 50%, FREE SHIPPING OVER $50</div>
+    </div>
+
+</div>
+
+</body>
+</html>
